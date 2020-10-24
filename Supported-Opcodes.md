@@ -1,4 +1,8 @@
-# Supported Opcodes
+
+---
+[Ret](#Ret), [Ldc_I4](#Ldc_I4), [Ldstr](#Ldstr), [Call](#Call), [Nop](#Nop), [Pop](#Pop), [Ldsfld](#Ldsfld), [Stsfld](#Stsfld), [Brfalse](#Brfalse), [Brtrue](#Brtrue), [Br](#Br), [Ldloc](#Ldloc), [Stloc](#Stloc), [Ldarg](#Ldarg), [Newarr](#Newarr), [Castclass](#Castclass), [Newobj](#Newobj), [Dup](#Dup), [Ldftn](#Ldftn).
+
+---
 
 * ### Ret
 	* [Code](https://github.com/Mrakovic-ORG/NashaVM/blob/master/NashaVM/Nasha/Sources/Handlers/Ret.cpp)
